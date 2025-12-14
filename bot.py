@@ -16,8 +16,8 @@ from pydub import AudioSegment
 
 # ================= НАСТРОЙКИ =================
 
-TELEGRAM_TOKEN = "8177819655:AAHzvZaZENd2hNivSqlDKjeSk9Y4nLxDpxY"
-OPENAI_API_KEY = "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"
+TELEGRAM_TOKEN = "..."
+OPENAI_API_KEY = "..."
 
 VOSK_MODEL_PATH = "models/vosk-model-small-uk-v3-small"
 STORIES_FILE = "stories.json"
